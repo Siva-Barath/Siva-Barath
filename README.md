@@ -1,4 +1,4 @@
-html
+
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:12002F,45:512DA8,100:0288D1&text=SIVA%20BARATH&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%2F%20ML%20ENGINEER%20%20%E2%80%A2%20%20SOFTWARE%20DEVELOPER&descSize=16&descAlignY=58&animation=fadeIn" />
 </p>
@@ -58,10 +58,14 @@ html
 </p>
 
 <h3 align="center">AI & Machine Learning</h3>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Machine%20Learning-FF9900?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Generative%20AI-6C63FF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
@@ -131,22 +135,22 @@ Intelligent Document Forgery Detection and Forensic Analysis Platform using mach
 <tr>
 <td width="50%" valign="top">
 
-<h3>🧬 Chronic Disease Predictor</h3>
+<h3>💧 INGRES – Groundwater Intelligence Chatbot</h3>
 
-A machine learning application designed to predict chronic disease risks using health-related input features.
+A natural-language chatbot built over Tamil Nadu groundwater assessment data covering 38 districts.
 
 **Highlights**
-- Data preprocessing.
-- Machine learning classification.
-- Risk prediction.
-- Model-based analysis.
+- LLM-powered intent classification and entity extraction.
+- Few-shot prompt engineering.
+- Dataset-based validation and rule-based fallback.
+- Deterministic analytics with interactive charts.
 
 **Tech Stack**
 
-`Python` `Machine Learning` `Scikit-learn`
+`Python` `FastAPI` `Pandas` `OpenRouter API` `React.js` `Recharts`
 
 <p align="center">
-  <a href="https://github.com/Siva-Barath/Chronic-Disease-Predictor">
+  <a href="https://github.com/Siva-Barath/INGRES-Chatbot">
     <img src="https://img.shields.io/badge/VIEW%20PROJECT-512DA8?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
@@ -155,22 +159,23 @@ A machine learning application designed to predict chronic disease risks using h
 
 <td width="50%" valign="top">
 
-<h3>💳 PAYEASE</h3>
+<h3>🤖 Agentverse – OD Automation</h3>
 
-A full-stack payment application designed to provide a seamless digital payment experience.
+An autonomous multi-agent workflow for On-Duty application processing and attendance synchronization.
 
 **Highlights**
-- Full-stack application development.
-- Frontend and backend integration.
-- Database management.
-- Payment application workflows.
+- Multi-agent orchestration using LangGraph.
+- Document extraction using Tesseract OCR.
+- Automated policy and attendance checks.
+- Human-in-the-loop approval workflow.
+- JWT RBAC and audit logs.
 
 **Tech Stack**
 
-`React` `JavaScript` `Node.js` `MongoDB`
+`Python` `FastAPI` `LangGraph` `SQLAlchemy` `PostgreSQL` `Tesseract OCR` `React.js`
 
 <p align="center">
-  <a href="https://github.com/Siva-Barath/PAYEASE--Frontend">
+  <a href="https://github.com/Siva-Barath/Agentverse---OD-Automation">
     <img src="https://img.shields.io/badge/VIEW%20PROJECT-512DA8?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
